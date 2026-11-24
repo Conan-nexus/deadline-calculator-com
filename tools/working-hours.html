@@ -19,16 +19,80 @@
     <button class="lang-btn" data-lang="fr">🇫🇷 FR</button>
     <button class="lang-btn" data-lang="en">🇬🇧 EN</button>
   </div>
+
   <header>
     <h1><span data-i18n="hours-title">Working Hours Calculator</span></h1>
     <p data-i18n="hours-desc">Convert business days into working hours.</p>
   </header>
+
   <nav>
     <a href="../" data-i18n="nav-home">Home</a>
     <a href="business-days.html" data-i18n="nav-business-days">Business Days</a>
     <a href="working-hours.html" class="active" data-i18n="nav-working-hours">Working Hours</a>
     <a href="../legal/privacy.html" data-i18n="nav-privacy">Privacy</a>
     <a href="../legal/terms.html" data-i18n="nav-terms">Terms</a>
+  </nav>
+
+  <main>
+    <div class="card">
+      <h2><i>⏱️</i> <span data-i18n="hours-title">Working Hours Calculator</span></h2>
+      <p data-i18n="hours-desc" style="color:#94a3b8;margin-bottom:1rem;">Convert business days into working hours.</p>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="whDays" data-i18n="hours-label-days">Business days</label>
+          <input type="number" id="whDays" min="1" value="10" step="1">
+        </div>
+        <div class="form-group">
+          <label for="whHours" data-i18n="hours-label-hours">Hours per day</label>
+          <input type="number" id="whHours" min="1" max="24" value="7" step="0.5">
+        </div>
+      </div>
+
+      <div class="btn-group">
+        <button class="btn" id="whCalcBtn" data-i18n="btn-calculate">Calculate</button>
+        <button class="btn btn-secondary" id="whResetBtn" data-i18n="btn-reset">Reset</button>
+      </div>
+
+      <div class="result-box" id="whResult">
+        <div class="result-value" id="whResultValue"></div>
+        <div class="result-label"><span data-i18n="hours-result-total">Total number of hours:</span></div>
+        <div class="result-detail" id="whResultDetail"></div>
+        <div class="info-box" id="whInfo"></div>
+      </div>
+    </div>
+
+    <!-- Quick reference -->
+    <div class="card">
+      <h2><span data-i18n="hours-reference-title">Quick Reference</span></h2>
+      <table style="width:100%;border-collapse:collapse;color:#94a3b8;font-size:0.9rem;">
+        <thead>
+          <tr style="border-bottom:1px solid #334155;color:#cbd5e1;">
+            <th style="padding:0.5rem;text-align:left;" data-i18n="hours-label-days">Business days</th>
+            <th style="padding:0.5rem;text-align:left;" data-i18n="hours-label-hours">Hours/day</th>
+            <th style="padding:0.5rem;text-align:left;" data-i18n="hours-result-total">Total hours</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td style="padding:0.4rem 0.5rem;">5</td><td>7</td><td>35</td></tr>
+          <tr><td style="padding:0.4rem 0.5rem;">10</td><td>7</td><td>70</td></tr>
+          <tr><td style="padding:0.4rem 0.5rem;">20</td><td>7</td><td>140</td></tr>
+          <tr><td style="padding:0.4rem 0.5rem;">22</td><td>8</td><td>176</td></tr>
+          <tr><td style="padding:0.4rem 0.5rem;">30</td><td>7</td><td>210</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card text-center" style="padding:1rem;">
+      <p style="color:#475569;font-size:0.8rem;" data-i18n="ad-placeholder">— Advertisement —</p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="cross-links">
+        <strong>🇬🇧 <span data-i18n="footer-tools">Free Online Tools:</span></strong>
+        <a href="https://pseudo-generator.com">Pseudo Generator</a> •
         <a href="https://maze-creator.com">Maze Generator</a> •
         <a href="https://deadline-calculator.com">Deadline Calculator</a> •
         <a href="https://tap-tempo.net">BPM Counter</a>
@@ -36,3 +100,49 @@
       <div class="footer-links">
         <a href="../legal/privacy.html" data-i18n="nav-privacy">Privacy</a>
         <a href="../legal/terms.html" data-i18n="nav-terms">Terms</a>
+      </div>
+      <div class="copyright">
+        <p data-i18n="footer-copyright">© 2025 Deadline Calculator. All rights reserved.</p>
+        <p data-i18n="footer-not-affiliated" style="margin-top:0.3rem;">This site is not affiliated with Google, Microsoft or any other company.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/translator.js"></script>
+  <script src="../js/deadline-calculator.js"></script>
+  <script>
+    (function() {
+      function calculate() {
+        const days = parseInt(document.getElementById('whDays').value);
+        const hours = parseFloat(document.getElementById('whHours').value);
+
+        if (isNaN(days) || days <= 0) { alert(t('error-days-positive')); return; }
+        if (isNaN(hours) || hours <= 0 || hours > 24) { alert('Please enter valid hours (1-24).'); return; }
+
+        const total = days * hours;
+        const weeks = (total / (5 * hours)).toFixed(1);
+
+        const el = document.getElementById('whResult');
+        document.getElementById('whResultValue').textContent = total + ' h';
+        document.getElementById('whResultDetail').textContent =
+          `${weeks} ${t('hours-result-weeks')} (${days} ${t('hours-label-days')} × ${hours} h/day)`;
+        document.getElementById('whInfo').textContent =
+          t('hours-detail').replace('{h}', hours).replace('{d}', days);
+        el.classList.add('visible');
+      }
+
+      document.getElementById('whCalcBtn').addEventListener('click', calculate);
+      document.getElementById('whResetBtn').addEventListener('click', function() {
+        document.getElementById('whResult').classList.remove('visible');
+        document.getElementById('whDays').value = '10';
+        document.getElementById('whHours').value = '7';
+      });
+
+      document.addEventListener('keydown', function(e) {
+        if (e.key === 'Enter' && document.activeElement.tagName === 'INPUT') calculate();
+      });
+    })();
+  </script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-xxxxxxxxxxxxxxxx" crossorigin="anonymous"></script>
+</body>
+</html>
