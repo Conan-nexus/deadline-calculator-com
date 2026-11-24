@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="biz-title">Business Days Calculator</title>
+  <meta name="description" content="Calculate the exact number of business days between two dates. Free online business days counter with FR/US/GB holidays.">
+  <meta name="keywords" content="business days calculator, working days, business days between dates, jours ouvrés, compteur jours ouvrés">
+  <meta property="og:title" content="Business Days Calculator — Free Online Tool">
+  <meta property="og:description" content="Calculate exact business days between two dates with holiday calendars.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://deadline-calculator.com/tools/business-days.html">
+  <link rel="canonical" href="https://deadline-calculator.com/tools/business-days.html">
+  <meta name="google-adsense-account" content="ca-pub-xxxxxxxxxxxxxxxx">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <div class="lang-bar">
+    <button class="lang-btn" data-lang="fr">🇫🇷 FR</button>
+    <button class="lang-btn" data-lang="en">🇬🇧 EN</button>
+  </div>
+
+  <header>
+    <h1><span data-i18n="biz-title">Business Days Calculator</span></h1>
+    <p data-i18n="biz-desc">Calculate the exact number of business days between two dates.</p>
+  </header>
+
+  <nav>
+    <a href="../" data-i18n="nav-home">Home</a>
+    <a href="business-days.html" class="active" data-i18n="nav-business-days">Business Days</a>
+    <a href="working-hours.html" data-i18n="nav-working-hours">Working Hours</a>
+    <a href="../legal/privacy.html" data-i18n="nav-privacy">Privacy</a>
+    <a href="../legal/terms.html" data-i18n="nav-terms">Terms</a>
+    <a href="../legal/contact.html" data-i18n="nav-contact">Contact</a>
+  </nav>
+
+  <main>
+    <div class="card">
+      <h2><i>📆</i> <span data-i18n="biz-title">Business Days Calculator</span></h2>
+      <p data-i18n="biz-desc" style="color:#94a3b8;margin-bottom:1rem;">Calculate the exact number of business days between two dates.</p>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="bizStart" data-i18n="label-start-date">Start date</label>
+          <input type="date" id="bizStart">
+        </div>
+        <div class="form-group">
+          <label for="bizEnd" data-i18n="label-end-date">End date</label>
+          <input type="date" id="bizEnd">
+        </div>
+        <div class="form-group">
+          <label for="bizCountry" data-i18n="label-country">Country (holidays)</label>
+          <select id="bizCountry">
+            <option value="FR" data-i18n="country-fr">France</option>
+            <option value="US" data-i18n="country-us">United States</option>
+            <option value="GB" data-i18n="country-gb">United Kingdom</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="btn-group">
+        <button class="btn" id="bizCalcBtn" data-i18n="btn-calculate">Calculate</button>
+        <button class="btn btn-secondary" id="bizResetBtn" data-i18n="btn-reset">Reset</button>
+      </div>
+
+      <div class="result-box" id="bizResult">
+        <div class="result-value" id="bizResultValue"></div>
+        <div class="result-label"><span data-i18n="biz-result">Business days between the two dates:</span></div>
+        <div class="result-detail" id="bizResultDetail"></div>
+        <div class="calendar-mini" id="bizCalendar"></div>
+        <div class="info-box" id="bizInfo"></div>
+      </div>
+    </div>
+
+    <div class="card text-center" style="padding:1rem;">
+      <p style="color:#475569;font-size:0.8rem;" data-i18n="ad-placeholder">— Advertisement —</p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="cross-links">
+        <strong>🇬🇧 <span data-i18n="footer-tools">Free Online Tools:</span></strong>
+        <a href="https://pseudo-generator.com">Pseudo Generator</a> •
+        <a href="https://mazegenerator.com">Maze Generator</a> •
+        <a href="https://deadline-calculator.com">Deadline Calculator</a> •
+        <a href="https://bpmcounter.com">BPM Counter</a>
+      </div>
+      <div class="footer-links">
+        <a href="../legal/privacy.html" data-i18n="nav-privacy">Privacy</a>
+        <a href="../legal/terms.html" data-i18n="nav-terms">Terms</a>
+        <a href="../legal/contact.html" data-i18n="nav-contact">Contact</a>
+      </div>
+      <div class="copyright">
+        <p data-i18n="footer-copyright">© 2025 Deadline Calculator. All rights reserved.</p>
+        <p data-i18n="footer-not-affiliated" style="margin-top:0.3rem;">This site is not affiliated with Google, Microsoft or any other company.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/translator.js"></script>
+  <script src="../js/deadline-calculator.js"></script>
+  <script>
+    (function() {
+      const today = DeadlineCalc.formatDate(new Date());
+      document.getElementById('bizStart').value = today;
+      const future = new Date();
+      future.setDate(future.getDate() + 30);
+      document.getElementById('bizEnd').value = DeadlineCalc.formatDate(future);
+
+      function calculate() {
+        const startStr = document.getElementById('bizStart').value;
+        const endStr = document.getElementById('bizEnd').value;
+        const country = document.getElementById('bizCountry').value;
+
+        if (!startStr || !endStr) { alert(t('error-start-date')); return; }
+
+        const start = DeadlineCalc.parseDate(startStr);
+        const end = DeadlineCalc.parseDate(endStr);
+        if (!start || !end) { alert(t('error-start-date')); return; }
+
+        const result = DeadlineCalc.countBusinessDays(start, end, country);
+        const el = document.getElementById('bizResult');
+        document.getElementById('bizResultValue').textContent = result.businessDays;
+        document.getElementById('bizResultDetail').textContent =
+          `${result.calendarDays} ${t('result-total-days')}, ${result.weekends} ${t('biz-weekends')}, ${result.holidays} ${t('biz-holidays')}`;
+
+        const info = document.getElementById('bizInfo');
+        info.textContent = result.holidayNames.length
+          ? t('result-holidays') + ': ' + result.holidayNames.join(', ')
+          : '';
+
+        DeadlineCalc.generateCalendarVisual(start, end, country, 'bizCalendar');
+        el.classList.add('visible');
+      }
+
+      document.getElementById('bizCalcBtn').addEventListener('click', calculate);
+      document.getElementById('bizResetBtn').addEventListener('click', function() {
+        document.getElementById('bizResult').classList.remove('visible');
+        document.getElementById('bizStart').value = today;
+        document.getElementById('bizEnd').value = DeadlineCalc.formatDate(future);
+      });
+
+      document.addEventListener('keydown', function(e) {
+        if (e.key === 'Enter' && document.activeElement.tagName === 'INPUT') calculate();
+      });
+    })();
+  </script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-xxxxxxxxxxxxxxxx" crossorigin="anonymous"></script>
+</body>
+</html>

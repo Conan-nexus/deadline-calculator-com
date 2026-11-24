@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://deadline-calculator.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://deadline-calculator.com/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://deadline-calculator.com/?lang=fr" />
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://deadline-calculator.com/tools/business-days.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://deadline-calculator.com/tools/business-days.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://deadline-calculator.com/tools/business-days.html?lang=fr" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://deadline-calculator.com/tools/working-hours.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://deadline-calculator.com/tools/working-hours.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://deadline-calculator.com/tools/working-hours.html?lang=fr" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://deadline-calculator.com/legal/privacy.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://deadline-calculator.com/legal/terms.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://deadline-calculator.com/legal/contact.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+</urlset>
