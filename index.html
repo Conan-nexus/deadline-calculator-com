@@ -6,7 +6,6 @@
   <title data-i18n="site-title">Deadline Calculator</title>
   <meta name="description" content="Calculate deadlines, business days and working hours online. Free bilingual FR/EN deadline calculator with holiday calendar.">
   <meta name="keywords" content="deadline calculator, business days, working days, work hours, deadline, date calculator, jours ouvrés, calcul délais">
-
   <!-- Open Graph -->
   <meta property="og:title" content="Deadline Calculator — Free Online Tool">
   <meta property="og:description" content="Calculate end dates, business days, and working hours. Free online tool.">
@@ -14,13 +13,10 @@
   <meta property="og:url" content="https://deadline-calculator.com/">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="fr_FR">
-
   <!-- Canonical -->
   <link rel="canonical" href="https://deadline-calculator.com/">
-
   <!-- AdSense placeholder -->
   <meta name="google-adsense-account" content="ca-pub-xxxxxxxxxxxxxxxx">
-
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -29,13 +25,11 @@
     <button class="lang-btn" data-lang="fr" data-i18n="lang-fr">🇫🇷 FR</button>
     <button class="lang-btn" data-lang="en" data-i18n="lang-en">🇬🇧 EN</button>
   </div>
-
   <!-- Header -->
   <header>
     <h1><span data-i18n="site-title">Deadline Calculator</span></h1>
     <p data-i18n="site-subtitle">Calculate deadlines, business days and working hours</p>
   </header>
-
   <!-- Navigation -->
   <nav>
     <a href="/" class="active" data-i18n="nav-home">Home</a>
@@ -43,113 +37,6 @@
     <a href="tools/working-hours.html" data-i18n="nav-working-hours">Working Hours</a>
     <a href="legal/privacy.html" data-i18n="nav-privacy">Privacy</a>
     <a href="legal/terms.html" data-i18n="nav-terms">Terms</a>
-    <a href="legal/contact.html" data-i18n="nav-contact">Contact</a>
-  </nav>
-
-  <!-- Main Content -->
-  <main>
-    <div class="card">
-      <h2><i>📅</i> <span data-i18n="calc-title">Deadline Calculator</span></h2>
-      <p data-i18n="calc-desc" style="color:#94a3b8;margin-bottom:1rem;">Calculate end date or number of business days between two dates.</p>
-
-      <!-- Mode Toggle -->
-      <div class="mode-toggle" id="modeToggle">
-        <button class="mode-btn active" data-mode="a" data-i18n="mode-a">Start date + Days → End date</button>
-        <button class="mode-btn" data-mode="b" data-i18n="mode-b">Start date + End date → Days</button>
-      </div>
-
-      <!-- Mode A form -->
-      <div id="modeAForm">
-        <div class="form-row">
-          <div class="form-group">
-            <label for="startDate" data-i18n="label-start-date">Start date</label>
-            <input type="date" id="startDate">
-          </div>
-          <div class="form-group">
-            <label for="businessDays" data-i18n="label-days">Business days</label>
-            <input type="number" id="businessDays" min="1" value="10" step="1">
-          </div>
-          <div class="form-group">
-            <label for="countryA" data-i18n="label-country">Country (holidays)</label>
-            <select id="countryA">
-              <option value="FR" data-i18n="country-fr">France</option>
-              <option value="US" data-i18n="country-us">United States</option>
-              <option value="GB" data-i18n="country-gb">United Kingdom</option>
-            </select>
-          </div>
-        </div>
-      </div>
-
-      <!-- Mode B form -->
-      <div id="modeBForm" style="display:none;">
-        <div class="form-row">
-          <div class="form-group">
-            <label for="startDateB" data-i18n="label-start-date">Start date</label>
-            <input type="date" id="startDateB">
-          </div>
-          <div class="form-group">
-            <label for="endDateB" data-i18n="label-end-date">End date</label>
-            <input type="date" id="endDateB">
-          </div>
-          <div class="form-group">
-            <label for="countryB" data-i18n="label-country">Country (holidays)</label>
-            <select id="countryB">
-              <option value="FR" data-i18n="country-fr">France</option>
-              <option value="US" data-i18n="country-us">United States</option>
-              <option value="GB" data-i18n="country-gb">United Kingdom</option>
-            </select>
-          </div>
-        </div>
-      </div>
-
-      <!-- Buttons -->
-      <div class="btn-group">
-        <button class="btn" id="calcBtn" data-i18n="btn-calculate">Calculate</button>
-        <button class="btn btn-secondary" id="resetBtn" data-i18n="btn-reset">Reset</button>
-      </div>
-
-      <!-- Result -->
-      <div class="result-box" id="resultBox">
-        <div class="result-value" id="resultValue"></div>
-        <div class="result-label" id="resultLabel"></div>
-        <div class="result-detail" id="resultDetail"></div>
-        <!-- Mini calendar -->
-        <div class="calendar-mini" id="calendarVisual"></div>
-        <div class="info-box" id="resultInfo"></div>
-      </div>
-    </div>
-
-    <!-- Ad placeholder -->
-    <div class="card text-center" style="padding:1rem;">
-      <p style="color:#475569;font-size:0.8rem;" data-i18n="ad-placeholder">— Advertisement —</p>
-    </div>
-
-    <!-- Features -->
-    <div class="card">
-      <h2><span data-i18n="features-title">Features</span></h2>
-      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem;">
-        <div class="info-box" style="border-left-color:#22c55e;">
-          <strong data-i18n="feat-accurate">Accurate</strong><br>
-          <span data-i18n="feat-accurate-desc">Excludes weekends and public holidays</span>
-        </div>
-        <div class="info-box" style="border-left-color:#f59e0b;">
-          <strong data-i18n="feat-bilingual">Bilingual</strong><br>
-          <span data-i18n="feat-bilingual-desc">French &amp; English interface</span>
-        </div>
-        <div class="info-box" style="border-left-color:#8b5cf6;">
-          <strong data-i18n="feat-countries">3 Country Calendars</strong><br>
-          <span data-i18n="feat-countries-desc">FR/US/GB holidays included</span>
-        </div>
-      </div>
-    </div>
-  </main>
-
-  <!-- Footer -->
-  <footer>
-    <div class="footer-inner">
-      <div class="cross-links">
-        <strong>🇬🇧 <span data-i18n="footer-tools">Free Online Tools:</span></strong>
-        <a href="https://pseudo-generator.com">Pseudo Generator</a> •
         <a href="https://maze-creator.com">Maze Generator</a> •
         <a href="https://deadline-calculator.com">Deadline Calculator</a> •
         <a href="https://tap-tempo.net">BPM Counter</a>
@@ -157,159 +44,3 @@
       <div class="footer-links">
         <a href="legal/privacy.html" data-i18n="nav-privacy">Privacy</a>
         <a href="legal/terms.html" data-i18n="nav-terms">Terms</a>
-        <a href="legal/contact.html" data-i18n="nav-contact">Contact</a>
-      </div>
-      <div class="copyright">
-        <p data-i18n="footer-copyright">© 2025 Deadline Calculator. All rights reserved.</p>
-        <p data-i18n="footer-not-affiliated" style="margin-top:0.3rem;">This site is not affiliated with Google, Microsoft or any other company.</p>
-      </div>
-    </div>
-  </footer>
-
-  <script src="js/translator.js"></script>
-  <script src="js/deadline-calculator.js"></script>
-  <script>
-    (function() {
-      let currentMode = 'a';
-
-      const modeBtns = document.querySelectorAll('.mode-btn');
-      const modeAForm = document.getElementById('modeAForm');
-      const modeBForm = document.getElementById('modeBForm');
-      const resultBox = document.getElementById('resultBox');
-
-      modeBtns.forEach(btn => {
-        btn.addEventListener('click', function() {
-          modeBtns.forEach(b => b.classList.remove('active'));
-          this.classList.add('active');
-          currentMode = this.getAttribute('data-mode');
-          if (currentMode === 'a') {
-            modeAForm.style.display = 'block';
-            modeBForm.style.display = 'none';
-          } else {
-            modeAForm.style.display = 'none';
-            modeBForm.style.display = 'block';
-          }
-          resultBox.classList.remove('visible');
-        });
-      });
-
-      function getCountry() {
-        return currentMode === 'a'
-          ? document.getElementById('countryA').value
-          : document.getElementById('countryB').value;
-      }
-
-      function calculate() {
-        resultBox.classList.remove('visible');
-
-        if (currentMode === 'a') {
-          const startStr = document.getElementById('startDate').value;
-          const daysStr = document.getElementById('businessDays').value;
-          const country = document.getElementById('countryA').value;
-
-          if (!startStr) { alert(t('error-start-date')); return; }
-          const days = parseInt(daysStr);
-          if (isNaN(days) || days <= 0) { alert(t('error-days-positive')); return; }
-
-          const startDate = DeadlineCalc.parseDate(startStr);
-          if (!startDate) { alert(t('error-start-date')); return; }
-
-          const result = DeadlineCalc.addBusinessDays(startDate, days, country);
-
-          const displayLang = currentLang || 'en';
-          document.getElementById('resultValue').textContent = DeadlineCalc.formatDateDisplay(result.endDate, displayLang);
-          document.getElementById('resultLabel').innerHTML = '<span data-i18n="result-end-date">Calculated end date:</span>';
-          document.getElementById('resultDetail').innerHTML =
-            `${result.calendarDays} <span data-i18n="result-total-days">calendar days</span> · ` +
-            `${result.weekends} <span data-i18n="result-weekends">weekends</span> · ` +
-            `${result.holidays} <span data-i18n="result-holidays">holidays excluded</span>` +
-            (result.holidayNames.length ? ' (' + result.holidayNames.join(', ') + ')' : '');
-
-          const infoEl = document.getElementById('resultInfo');
-          if (result.holidayNames.length) {
-            infoEl.textContent = t('result-include-end') + ' — ' + t('result-holidays') + ' ' + result.holidayNames.join(', ');
-          } else {
-            infoEl.textContent = t('result-include-end') + '.';
-          }
-
-          DeadlineCalc.generateCalendarVisual(startDate, result.endDate, country, 'calendarVisual');
-
-        } else {
-          const startStr = document.getElementById('startDateB').value;
-          const endStr = document.getElementById('endDateB').value;
-          const country = document.getElementById('countryB').value;
-
-          if (!startStr) { alert(t('error-start-date')); return; }
-          if (!endStr) { alert(t('error-end-date')); return; }
-
-          const startDate = DeadlineCalc.parseDate(startStr);
-          const endDate = DeadlineCalc.parseDate(endStr);
-
-          if (!startDate || !endDate) { alert(t('error-start-date')); return; }
-
-          const result = DeadlineCalc.countBusinessDays(startDate, endDate, country);
-
-          document.getElementById('resultValue').textContent = result.businessDays;
-          document.getElementById('resultLabel').innerHTML = '<span data-i18n="result-business-days">Number of business days:</span>';
-          document.getElementById('resultDetail').innerHTML =
-            `${result.calendarDays} <span data-i18n="result-total-days">calendar days</span> · ` +
-            `${result.weekends} <span data-i18n="result-weekends">weekends</span> · ` +
-            `${result.holidays} <span data-i18n="result-holidays">holidays excluded</span>` +
-            (result.holidayNames.length ? ' (' + result.holidayNames.join(', ') + ')' : '');
-
-          const infoEl = document.getElementById('resultInfo');
-          if (result.holidayNames.length) {
-            infoEl.textContent = t('result-holidays') + ': ' + result.holidayNames.join(', ');
-          } else {
-            infoEl.textContent = '';
-          }
-
-          DeadlineCalc.generateCalendarVisual(startDate, endDate, country, 'calendarVisual');
-        }
-
-        resultBox.classList.add('visible');
-      }
-
-      document.getElementById('calcBtn').addEventListener('click', calculate);
-      document.getElementById('resetBtn').addEventListener('click', function() {
-        resultBox.classList.remove('visible');
-        if (currentMode === 'a') {
-          document.getElementById('startDate').value = '';
-          document.getElementById('businessDays').value = '10';
-        } else {
-          document.getElementById('startDateB').value = '';
-          document.getElementById('endDateB').value = '';
-        }
-      });
-
-      // Enter key support
-      document.addEventListener('keydown', function(e) {
-        if (e.key === 'Enter') {
-          const active = document.activeElement;
-          if (active && active.tagName === 'INPUT' && active.type !== 'submit') {
-            calculate();
-          }
-        }
-      });
-
-      // Re-translate result labels on lang change
-      document.addEventListener('langchange', function() {
-        if (resultBox.classList.contains('visible')) {
-          // Result labels get re-translated automatically via data-i18n
-        }
-      });
-
-      // Set today's date as default for date inputs
-      const today = DeadlineCalc.formatDate(new Date());
-      document.getElementById('startDate').value = today;
-      document.getElementById('startDateB').value = today;
-      // Set end date to 30 days from now
-      const future = new Date();
-      future.setDate(future.getDate() + 30);
-      document.getElementById('endDateB').value = DeadlineCalc.formatDate(future);
-    })();
-  </script>
-  <!-- AdSense placeholder -->
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-xxxxxxxxxxxxxxxx" crossorigin="anonymous"></script>
-</body>
-</html>
