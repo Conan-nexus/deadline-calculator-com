@@ -11,25 +11,26 @@
 
 const HOLIDAYS = {
   FR: [
-    { m: 1,  d: 1,  name: "Jour de l'An" },
-    { m: 5,  d: 1,  name: "Fête du Travail" },
-    { m: 5,  d: 8,  name: "Victoire 1945" },
-    { m: 7,  d: 14, name: "Fête Nationale" },
-    { m: 8,  d: 15, name: "Assomption" },
-    { m: 11, d: 1,  name: "Toussaint" },
-    { m: 11, d: 11, name: "Armistice" },
-    { m: 12, d: 25, name: "Noël" },
+    { m: 0,  d: 1,  name: "Jour de l'An" },
+    { m: 4,  d: 1,  name: "Fête du Travail" },
+    { m: 4,  d: 8,  name: "Victoire 1945" },
+    { m: 6,  d: 14, name: "Fête Nationale" },
+    { m: 7,  d: 15, name: "Assomption" },
+    { m: 10, d: 1,  name: "Toussaint" },
+    { m: 10, d: 11, name: "Armistice" },
+    { m: 11, d: 25, name: "Noël" },
+    { m: 11, d: 26, name: "Saint-Étienne" },
   ],
   US: [
-    { m: 1,  d: 1,  name: "New Year's Day" },
-    { m: 7,  d: 4,  name: "Independence Day" },
-    { m: 11, d: 11, name: "Veterans Day" },
-    { m: 12, d: 25, name: "Christmas Day" },
+    { m: 0,  d: 1,  name: "New Year's Day" },
+    { m: 6,  d: 4,  name: "Independence Day" },
+    { m: 10, d: 11, name: "Veterans Day" },
+    { m: 11, d: 25, name: "Christmas Day" },
   ],
   GB: [
-    { m: 1,  d: 1,  name: "New Year's Day" },
-    { m: 12, d: 25, name: "Christmas Day" },
-    { m: 12, d: 26, name: "Boxing Day" },
+    { m: 0,  d: 1,  name: "New Year's Day" },
+    { m: 11, d: 25, name: "Christmas Day" },
+    { m: 11, d: 26, name: "Boxing Day" },
   ]
 };
 
