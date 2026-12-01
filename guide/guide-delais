@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Comment calculer des délais — Guide Deadline Calculator</title>
+  <meta name="description" content="Apprenez à calculer les jours ouvrés, les heures de travail et les délais en ligne. Calculateur de délais gratuit bilingue avec calendriers FR/US/GB.">
+  <meta property="og:title" content="Comment calculer des délais — Guide Deadline Calculator">
+  <meta property="og:description" content="Apprenez à calculer les jours ouvrés, heures de travail et délais en ligne.">
+  <meta property="og:url" content="https://deadline-calculator.com/guide/guide-delais">
+  <meta property="og:type" content="article">
+  <link rel="canonical" href="https://deadline-calculator.com/guide/guide-delais">
+  <link rel="stylesheet" href="/css/style.css">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3353013606252128" crossorigin="anonymous"></script>
+  <meta name="google-adsense-account" content="ca-pub-3353013606252128">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "Deadline Calculator", "item": "https://deadline-calculator.com/"},
+      {"@type": "ListItem", "position": 2, "name": "Guide", "item": "https://deadline-calculator.com/guide/guide-delais"}
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="lang-bar">
+    <button class="lang-btn active">🇫🇷 FR</button>
+    <button class="lang-btn" onclick="window.location.href='/guide/deadline-calculator-guide'">🇬🇧 EN</button>
+  </div>
+
+  <header>
+    <h1><span>Deadline Calculator</span> — Guide</h1>
+    <p>Comment calculer les délais, jours ouvrés et heures de travail</p>
+  </header>
+
+  <nav>
+    <a href="/">Accueil</a>
+    <a href="tools/business-days">Jours Ouvrés</a>
+    <a href="tools/working-hours">Heures de Travail</a>
+    <a href="/guide/guide-delais" class="active">Guide</a>
+    <a href="legal/privacy.html">Confidentialité</a>
+    <a href="legal/mentions-legales.html">Mentions Légales</a>
+    <a href="legal/terms.html">CGU</a>
+  </nav>
+
+  <main>
+    <div class="legal-content">
+      <h1>Comment calculer des délais</h1>
+      <p class="last-updated">Dernière mise à jour : Décembre 2026</p>
+
+      <h2>Méthode A : Date de début + Jours ouvrés → Date de fin</h2>
+      <p>Utilisez ce mode quand vous connaissez votre date de début et devez trouver la date de fin après un certain nombre de jours ouvrés.</p>
+      <ol>
+        <li>Entrez votre <strong>date de début</strong></li>
+        <li>Entrez le nombre de <strong>jours ouvrés</strong></li>
+        <li>Sélectionnez votre <strong>pays</strong> (FR/US/GB) pour exclure les jours fériés</li>
+        <li>Cliquez sur <strong>Calculer</strong></li>
+      </ol>
+      <p>L'outil exclut automatiquement les week-ends et les jours fériés reconnus pour le pays sélectionné.</p>
+
+      <h2>Méthode B : Date de début + Date de fin → Jours ouvrés</h2>
+      <p>Utilisez ce mode pour compter le nombre de jours ouvrés entre deux dates.</p>
+      <ol>
+        <li>Entrez votre <strong>date de début</strong> et <strong>date de fin</strong></li>
+        <li>Sélectionnez votre <strong>pays</strong></li>
+        <li>Cliquez sur <strong>Calculer</strong></li>
+      </ol>
+
+      <h2>Comprendre les résultats</h2>
+      <ul>
+        <li><strong>Jours calendaires</strong> — Total des jours incluant week-ends et fériés</li>
+        <li><strong>Week-ends</strong> — Nombre de samedis et dimanches exclus</li>
+        <li><strong>Jours fériés exclus</strong> — Jours fériés spécifiques à votre pays</li>
+      </ul>
+      <p>Un mini-calendrier visuel montre la plage de dates avec un code couleur.</p>
+
+      <h2>Calendriers des jours fériés</h2>
+      <ul>
+        <li><strong>France (FR)</strong> — 11 jours fériés dont Jour de l'An, Lundi de Pâques, Fête du Travail</li>
+        <li><strong>États-Unis (US)</strong> — 11 jours fériés dont New Year's Day, Independence Day</li>
+        <li><strong>Royaume-Uni (GB)</strong> — 8 bank holidays dont New Year's Day, Good Friday</li>
+      </ul>
+
+      <h2>Cas d'usage</h2>
+      <ul>
+        <li>Planification de délais de projet</li>
+        <li>Calculs de délais contractuels et juridiques</li>
+        <li>Suivi des délais de paiement de factures</li>
+        <li>Conformité aux SLA (accords de niveau de service)</li>
+        <li>Planification de travaux académiques</li>
+        <li>Délais de procédures administratives</li>
+      </ul>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="cross-links">
+        <strong>🇬🇧 Free Online Tools:</strong>
+        <a href="https://pseudo-generator.com">Pseudo Generator</a> •
+        <a href="https://maze-creator.com">Maze Generator</a> •
+        <a href="https://deadline-calculator.com">Deadline Calculator</a> •
+        <a href="https://tap-tempo.net">BPM Counter</a>
+        <a href="https://actual-ruler.com">Actual Ruler</a> •
+        <a href="https://font-picker.com">Font Picker</a> •
+        <a href="https://check-my-password.com">Password Check</a> •
+        <a href="https://color-palette.net">Color Palette</a> •
+        <a href="https://cover-letter-generator.com">Cover Letter Generator</a>
+      </div>
+      <div class="footer-links">
+        <a href="legal/privacy.html">Confidentialité</a>
+        <a href="legal/mentions-legales.html">Mentions Légales</a>
+        <a href="legal/terms.html">CGU</a>
+      </div>
+      <div class="copyright">
+        <p>© 2026 Deadline Calculator. Tous droits réservés.</p>
+        <p style="margin-top:0.3rem;">Ce site n'est affilié ni à Google, Microsoft ou toute autre entreprise.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

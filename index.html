@@ -23,6 +23,60 @@
   <!-- AdSense placeholder -->
 
   <link rel="stylesheet" href="css/style.css">
+
+  <!-- Schema.org HowTo + FAQ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Deadline Calculator — Free Online Tool",
+    "description": "Calculate deadlines, business days and working hours online. Free bilingual FR/EN deadline calculator with holiday calendar.",
+    "url": "https://deadline-calculator.com",
+    "mainEntity": [
+      {
+        "@type": "HowTo",
+        "name": "How to calculate a deadline",
+        "description": "Steps to calculate end dates or count business days",
+        "step": [
+          {"@type": "HowToStep", "position": 1, "name": "Choose mode", "text": "Select 'Start + Days → End date' or 'Start + End → Days'."},
+          {"@type": "HowToStep", "position": 2, "name": "Enter dates", "text": "Fill in the start date and either the number of days or the end date."},
+          {"@type": "HowToStep", "position": 3, "name": "Select country", "text": "Choose your country (FR/US/GB) for accurate holiday exclusion."},
+          {"@type": "HowToStep", "position": 4, "name": "Calculate", "text": "Click Calculate to get the result with a visual mini-calendar."}
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is the deadline calculator really free?",
+            "acceptedAnswer": {"@type": "Answer", "text": "Yes, 100% free. No signup, no limits, no hidden fees."}
+          },
+          {
+            "@type": "Question",
+            "name": "What countries are supported for holidays?",
+            "acceptedAnswer": {"@type": "Answer", "text": "France (FR), United States (US), and United Kingdom (GB). More countries coming soon."}
+          },
+          {
+            "@type": "Question",
+            "name": "What counts as a business day?",
+            "acceptedAnswer": {"@type": "Answer", "text": "Business days are Monday through Friday, excluding weekends and public holidays for your selected country."}
+          },
+          {
+            "@type": "Question",
+            "name": "Can I calculate working hours too?",
+            "acceptedAnswer": {"@type": "Answer", "text": "Yes, visit our Working Hours tool to calculate work hours between dates."}
+          },
+          {
+            "@type": "Question",
+            "name": "How accurate are the holiday calendars?",
+            "acceptedAnswer": {"@type": "Answer", "text": "Very accurate. Each country's holiday calendar includes all official public holidays for the current and upcoming years."}
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <!-- Language Selector -->
@@ -142,6 +196,53 @@
           <span data-i18n="feat-countries-desc">FR/US/GB holidays included</span>
         </div>
       </div>
+    </div>
+
+    <!-- How-to Section -->
+    <div class="card">
+      <h2><span data-i18n="howto-title">How to Calculate a Deadline</span></h2>
+      <ol style="color: #94a3b8; line-height: 1.8; padding-left: 1.2rem;">
+        <li><strong data-i18n="howto-step1">Choose mode</strong> — <span data-i18n="howto-step1-desc">Select "Start + Days → End date" or "Start + End → Days".</span></li>
+        <li><strong data-i18n="howto-step2">Enter dates</strong> — <span data-i18n="howto-step2-desc">Fill in the start date and either days or end date.</span></li>
+        <li><strong data-i18n="howto-step3">Select country</strong> — <span data-i18n="howto-step3-desc">Choose FR/US/GB for accurate holiday exclusion.</span></li>
+        <li><strong data-i18n="howto-step4">Calculate</strong> — <span data-i18n="howto-step4-desc">Click Calculate for the result with a visual mini-calendar.</span></li>
+      </ol>
+    </div>
+
+    <!-- FAQ Section -->
+    <div class="card" itemscope="" itemtype="https://schema.org/FAQPage">
+      <h2><i>❓</i> <span data-i18n="faq-title">Frequently Asked Questions</span></h2>
+      <div itemscope="" itemprop="mainEntity" itemtype="https://schema.org/Question">
+        <h3 style="color:#cbd5e1;font-size:1rem;" itemprop="name" data-i18n="faq-q1">Is the deadline calculator really free?</h3>
+        <div itemprop="acceptedAnswer" itemscope="" itemtype="https://schema.org/Answer">
+          <p itemprop="text" style="color:#94a3b8;font-size:0.9rem;" data-i18n="faq-q1-a">Yes, 100% free. No signup, no limits, no hidden fees.</p>
+        </div>
+      </div>
+      <div itemscope="" itemprop="mainEntity" itemtype="https://schema.org/Question">
+        <h3 style="color:#cbd5e1;font-size:1rem;" itemprop="name" data-i18n="faq-q2">What countries are supported for holidays?</h3>
+        <div itemprop="acceptedAnswer" itemscope="" itemtype="https://schema.org/Answer">
+          <p itemprop="text" style="color:#94a3b8;font-size:0.9rem;" data-i18n="faq-q2-a">France (FR), United States (US), and United Kingdom (GB).</p>
+        </div>
+      </div>
+      <div itemscope="" itemprop="mainEntity" itemtype="https://schema.org/Question">
+        <h3 style="color:#cbd5e1;font-size:1rem;" itemprop="name" data-i18n="faq-q3">What counts as a business day?</h3>
+        <div itemprop="acceptedAnswer" itemscope="" itemtype="https://schema.org/Answer">
+          <p itemprop="text" style="color:#94a3b8;font-size:0.9rem;" data-i18n="faq-q3-a">Monday through Friday, excluding weekends and public holidays.</p>
+        </div>
+      </div>
+      <div itemscope="" itemprop="mainEntity" itemtype="https://schema.org/Question">
+        <h3 style="color:#cbd5e1;font-size:1rem;" itemprop="name" data-i18n="faq-q4">How accurate are the holiday calendars?</h3>
+        <div itemprop="acceptedAnswer" itemscope="" itemtype="https://schema.org/Answer">
+          <p itemprop="text" style="color:#94a3b8;font-size:0.9rem;" data-i18n="faq-q4-a">Very accurate. All official public holidays for current and upcoming years.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Guide Link -->
+    <div class="card" style="text-align:center;">
+      <p style="color:#94a3b8;" data-i18n="guide-cta">📖 Read our full guide:</p>
+      <a href="/guide/deadline-calculator-guide" class="btn" data-i18n="guide-link">How to Calculate Deadlines →</a>
+      <a href="/guide/guide-delais" class="btn" style="display:none;" data-i18n="guide-link-fr">Comment calculer des délais →</a>
     </div>
   </main>
 

@@ -3,4 +3,6 @@
   <url><loc>https://deadline-calculator.com/</loc><priority>1.0</priority></url>
   <url><loc>https://deadline-calculator.com/tools/business-days</loc><priority>0.8</priority></url>
   <url><loc>https://deadline-calculator.com/tools/working-hours</loc><priority>0.8</priority></url>
+  <url><loc>https://deadline-calculator.com/guide/deadline-calculator-guide</loc><priority>0.7</priority></url>
+  <url><loc>https://deadline-calculator.com/guide/guide-delais</loc><priority>0.7</priority></url>
 </urlset>
