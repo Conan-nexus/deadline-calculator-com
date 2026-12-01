@@ -6,6 +6,10 @@
 
 const lang = {
   fr: {
+    /* Language buttons */
+    'lang-fr': '🇫🇷 FR',
+    'lang-en': '🇬🇧 EN',
+
     /* Header / Nav */
     'site-title': 'Calculateur de Délais',
     'site-subtitle': 'Calculez vos délais, jours ouvrés et heures de travail',
@@ -76,11 +80,57 @@ const lang = {
     'footer-copyright': '© {year} Deadline Calculator. Tous droits réservés.',
     'footer-not-affiliated': 'Ce site n\'est pas affilié à Google, Microsoft ou toute autre entreprise.',
 
+    /* Features */
+    'features-title': 'Fonctionnalités',
+    'feat-accurate': 'Précis',
+    'feat-accurate-desc': 'Exclut les week-ends et jours fériés',
+    'feat-bilingual': 'Bilingue',
+    'feat-bilingual-desc': 'Interface français & anglais',
+    'feat-countries': '3 Calendriers',
+    'feat-countries-desc': 'Jours fériés FR/US/GB inclus',
+
+    /* How-to */
+    'howto-title': 'Comment calculer un délai',
+    'howto-step1': 'Choisir le mode',
+    'howto-step1-desc': 'Sélectionnez « Date début + Jours → Date fin » ou « Date début + Date fin → Jours ».',
+    'howto-step2': 'Saisir les dates',
+    'howto-step2-desc': 'Remplissez la date de début et soit les jours soit la date de fin.',
+    'howto-step3': 'Choisir le pays',
+    'howto-step3-desc': 'Sélectionnez FR/US/GB pour une exclusion précise des jours fériés.',
+    'howto-step4': 'Calculer',
+    'howto-step4-desc': 'Cliquez sur Calculer pour obtenir le résultat avec un mini-calendrier visuel.',
+
+    /* FAQ */
+    'faq-title': 'Questions Fréquentes',
+    'faq-q1': 'Le calculateur de délais est-il vraiment gratuit ?',
+    'faq-q1-a': 'Oui, 100 % gratuit. Pas d\'inscription, pas de limites, pas de frais cachés.',
+    'faq-q2': 'Quels pays sont pris en charge pour les jours fériés ?',
+    'faq-q2-a': 'France (FR), États-Unis (US) et Royaume-Uni (GB).',
+    'faq-q3': 'Qu\'est-ce qu\'un jour ouvré ?',
+    'faq-q3-a': 'Du lundi au vendredi, hors week-ends et jours fériés.',
+    'faq-q4': 'Les calendriers des jours fériés sont-ils précis ?',
+    'faq-q4-a': 'Très précis. Tous les jours fériés officiels pour l\'année en cours et les années à venir.',
+
+    /* Guide */
+    'guide-cta': '📖 Lisez notre guide complet :',
+    'guide-link': 'Comment calculer des délais →',
+    'guide-link-fr': 'Comment calculer des délais →',
+
+    /* Ad placeholder */
+    'ad-placeholder': '— Publicité —',
+
+    /* Hours tool reference */
+    'hours-reference-title': 'Référence Rapide',
+
     /* Errors & Validation */
     'select-country': 'Sélectionnez le pays',
   },
 
   en: {
+    /* Language buttons */
+    'lang-fr': '🇫🇷 FR',
+    'lang-en': '🇬🇧 EN',
+
     /* Header / Nav */
     'site-title': 'Deadline Calculator',
     'site-subtitle': 'Calculate deadlines, business days and working hours',
@@ -150,6 +200,48 @@ const lang = {
     'footer-tools': 'Free Online Tools:',
     'footer-copyright': '© {year} Deadline Calculator. All rights reserved.',
     'footer-not-affiliated': 'This site is not affiliated with Google, Microsoft or any other company.',
+
+    /* Features */
+    'features-title': 'Features',
+    'feat-accurate': 'Accurate',
+    'feat-accurate-desc': 'Excludes weekends and public holidays',
+    'feat-bilingual': 'Bilingual',
+    'feat-bilingual-desc': 'French & English interface',
+    'feat-countries': '3 Country Calendars',
+    'feat-countries-desc': 'FR/US/GB holidays included',
+
+    /* How-to */
+    'howto-title': 'How to Calculate a Deadline',
+    'howto-step1': 'Choose mode',
+    'howto-step1-desc': 'Select "Start + Days → End date" or "Start + End → Days".',
+    'howto-step2': 'Enter dates',
+    'howto-step2-desc': 'Fill in the start date and either days or end date.',
+    'howto-step3': 'Select country',
+    'howto-step3-desc': 'Choose FR/US/GB for accurate holiday exclusion.',
+    'howto-step4': 'Calculate',
+    'howto-step4-desc': 'Click Calculate for the result with a visual mini-calendar.',
+
+    /* FAQ */
+    'faq-title': 'Frequently Asked Questions',
+    'faq-q1': 'Is the deadline calculator really free?',
+    'faq-q1-a': 'Yes, 100% free. No signup, no limits, no hidden fees.',
+    'faq-q2': 'What countries are supported for holidays?',
+    'faq-q2-a': 'France (FR), United States (US), and United Kingdom (GB).',
+    'faq-q3': 'What counts as a business day?',
+    'faq-q3-a': 'Monday through Friday, excluding weekends and public holidays.',
+    'faq-q4': 'How accurate are the holiday calendars?',
+    'faq-q4-a': 'Very accurate. All official public holidays for current and upcoming years.',
+
+    /* Guide */
+    'guide-cta': '📖 Read our full guide:',
+    'guide-link': 'How to Calculate Deadlines →',
+    'guide-link-fr': 'Comment calculer des délais →',
+
+    /* Ad placeholder */
+    'ad-placeholder': '— Advertisement —',
+
+    /* Hours tool reference */
+    'hours-reference-title': 'Quick Reference',
 
     /* Errors & Validation */
     'select-country': 'Select country',
