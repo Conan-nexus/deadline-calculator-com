@@ -41,9 +41,9 @@
     <a href="tools/business-days">Business Days</a>
     <a href="tools/working-hours">Working Hours</a>
     <a href="/guide/deadline-calculator-guide" class="active">Guide</a>
-    <a href="legal/privacy.html">Privacy</a>
-    <a href="legal/mentions-legales.html">Mentions Légales</a>
-    <a href="legal/terms.html">Terms</a>
+    <a href="legal/privacy">Privacy</a>
+    <a href="legal/mentions-legales">Mentions Légales</a>
+    <a href="legal/terms">Terms</a>
   </nav>
 
   <main>
@@ -114,9 +114,9 @@
         <a href="https://cover-letter-generator.com">Cover Letter Generator</a>
       </div>
       <div class="footer-links">
-        <a href="legal/privacy.html">Privacy</a>
-        <a href="legal/mentions-legales.html">Mentions Légales</a>
-        <a href="legal/terms.html">Terms</a>
+        <a href="legal/privacy">Privacy</a>
+        <a href="legal/mentions-legales">Mentions Légales</a>
+        <a href="legal/terms">Terms</a>
       </div>
       <div class="copyright">
         <p>© 2026 Deadline Calculator. All rights reserved.</p>
