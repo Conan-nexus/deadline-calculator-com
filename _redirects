@@ -1,3 +1,8 @@
+# Ghost routes → 404
 /legal/contact.html /404.html 404
 /legal/contact /404.html 404
 /legal/privacy1 /404.html 404
+
+# .html tool pages → 308 redirect to clean URL
+/tools/business-days.html /tools/business-days 308
+/tools/working-hours.html /tools/working-hours 308
