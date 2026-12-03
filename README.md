@@ -13,7 +13,3 @@ Calculate deadlines, business days, and working hours — fast and free.
 - Bilingual FR/EN
 
 Built with vanilla HTML/CSS/JS — everything runs client-side.
-
-## Product Hunt
-
-🚀 [View on Product Hunt](https://www.producthunt.com/)
