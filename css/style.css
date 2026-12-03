@@ -58,18 +58,32 @@ body {
 header {
   background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
   border-bottom: 1px solid #1e293b;
-  padding: 1.5rem 1rem;
+  padding: 1.2rem 1rem 0.8rem;
   text-align: center;
 }
 
-header h1 {
+header .logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
+  color: #f1f5f9;
   font-size: 1.8rem;
   font-weight: 700;
+}
+
+header .logo:hover {
+  text-decoration: none;
   color: #f1f5f9;
 }
 
-header h1 span {
-  color: #3b82f6;
+header .logo .logo-img {
+  width: 20px;
+  height: 20px;
+  max-width: 20px;
+  max-height: 20px;
+  border-radius: 3px;
+  vertical-align: middle;
 }
 
 header p {
