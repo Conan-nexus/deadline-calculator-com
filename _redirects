@@ -1,7 +1,22 @@
-# Ghost routes → 404
+# Ghost routes — retourner 404 au lieu de la homepage
 /legal/contact.html /404.html 404
 /legal/contact /404.html 404
 /legal/privacy1 /404.html 404
+/legal/privacy2 /404.html 404
+/legal/mentions-legales2 /404.html 404
+/legal/mentions-legales30 /404.html 404
+
+# Locale ghost routes — 404
+/es/* /404.html 404
+/de/* /404.html 404
+/ru/* /404.html 404
+/ja/* /404.html 404
+/ko/* /404.html 404
+/it/* /404.html 404
+/pt/* /404.html 404
+
+# Duplicated path ghost routes — 404
+/legal/tools/* /404.html 404
 
 # .html tool pages → 308 redirect to clean URL
 /tools/business-days.html /tools/business-days 308
