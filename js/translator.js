@@ -116,6 +116,12 @@ const lang = {
     'guide-link': 'Comment calculer des délais →',
     'guide-link-fr': 'Comment calculer des délais →',
 
+    /* Blog */
+    'blog_link': 'Blog',
+    'blog-title': 'Blog — Calculateur de Délais',
+    'blog-heading': '📝 Blog — Planification des délais &amp; Productivité',
+    'blog-desc': 'Articles sur la planification des délais, les jours ouvrés, la gestion de projet et la productivité.',
+
     /* Ad placeholder */
     'ad-placeholder': '— Publicité —',
 
@@ -236,6 +242,12 @@ const lang = {
     'guide-cta': '📖 Read our full guide:',
     'guide-link': 'How to Calculate Deadlines →',
     'guide-link-fr': 'Comment calculer des délais →',
+
+    /* Blog */
+    'blog_link': 'Blog',
+    'blog-title': 'Blog — Deadline Calculator',
+    'blog-heading': '📝 Blog — Deadline Planning &amp; Productivity Tips',
+    'blog-desc': 'Articles about deadline planning, business days, project management, and productivity.',
 
     /* Ad placeholder */
     'ad-placeholder': '— Advertisement —',
