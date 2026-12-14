@@ -21,3 +21,6 @@
 # .html tool pages → 308 redirect to clean URL
 /tools/business-days.html /tools/business-days 308
 /tools/working-hours.html /tools/working-hours 308
+
+# Old sitemap → redirect to current
+/sitemap/en.xml /sitemap.xml 301
