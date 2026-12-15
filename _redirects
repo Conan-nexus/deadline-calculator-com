@@ -24,3 +24,7 @@
 
 # Old sitemap → redirect to current
 /sitemap/en.xml /sitemap.xml 301
+
+# Guide clean URLs → serve .html files (internal rewrite)
+/guide/deadline-calculator-guide /guide/deadline-calculator-guide.html 200
+/guide/guide-delais /guide/guide-delais.html 200
