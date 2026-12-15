@@ -19,6 +19,7 @@ const lang = {
     'nav-privacy': 'Confidentialité',
     'nav-terms': 'CGU',
     'nav-contact': 'Contact',
+    'nav-guide': 'Guide',
 
     /* Calculator */
     'calc-title': 'Calculateur de Délais',
@@ -116,6 +117,20 @@ const lang = {
     'guide-link': 'Comment calculer des délais →',
     'guide-link-fr': 'Comment calculer des délais →',
 
+    /* About & Tips */
+    'about-title': 'À propos de cet outil',
+    'about-text': 'Cet outil en ligne gratuit vous aide à effectuer vos tâches rapidement et efficacement, directement dans votre navigateur. Pas de téléchargement, pas d\'inscription, sans complication. Que vous soyez professionnel, étudiant ou utilisateur occasionnel, cet outil est conçu pour être intuitif et fiable. Ajoutez-le à vos favoris et revenez quand vous en avez besoin.',
+    'tips-title': 'Conseils pour de meilleurs résultats',
+    'tips-intro': 'Suivez ces conseils simples pour tirer le meilleur parti de cet outil.',
+    'tip1-title': 'Restez simple',
+    'tip1-text': 'Commencez par les bases et explorez les fonctionnalités avancées au fur et à mesure. L\'outil est conçu pour être intuitif.',
+    'tip2-title': 'Ajoutez aux favoris',
+    'tip2-text': 'Enregistrez cette page dans vos favoris pour la retrouver rapidement quand vous en avez besoin.',
+    'tip3-title': 'Partagez avec d\'autres',
+    'tip3-text': 'Connaissez-vous quelqu\'un qui pourrait utiliser cet outil ? Partagez le lien — il est totalement gratuit et le restera toujours.',
+    'tip4-title': 'Consultez le guide',
+    'tip4-text': 'Visitez la page Guide pour des instructions détaillées et des conseils d\'utilisation avancés.',
+
     /* Blog */
     'blog_link': 'Blog',
     'blog-title': 'Blog — Calculateur de Délais',
@@ -146,6 +161,7 @@ const lang = {
     'nav-privacy': 'Privacy',
     'nav-terms': 'Terms',
     'nav-contact': 'Contact',
+    'nav-guide': 'Guide',
 
     /* Calculator */
     'calc-title': 'Deadline Calculator',
@@ -242,6 +258,21 @@ const lang = {
     'guide-cta': '📖 Read our full guide:',
     'guide-link': 'How to Calculate Deadlines →',
     'guide-link-fr': 'Comment calculer des délais →',
+    'guide-link-en': 'Deadline Calculator Guide →',
+
+    /* About & Tips */
+    'about-title': 'About This Tool',
+    'about-text': 'This free online tool helps you get things done quickly and efficiently right in your browser. No downloads, no sign-ups, no hassle. Whether you are a professional, student, or casual user, this tool is designed to be intuitive and reliable. Bookmark it and come back anytime you need it.',
+    'tips-title': 'Tips for Best Results',
+    'tips-intro': 'Follow these simple tips to get the most out of this tool.',
+    'tip1-title': 'Keep it simple',
+    'tip1-text': 'Start with the basics and explore advanced features as you go. The tool is designed to be intuitive.',
+    'tip2-title': 'Bookmark for later',
+    'tip2-text': 'Save this page to your bookmarks so you can find it quickly whenever you need it.',
+    'tip3-title': 'Share with others',
+    'tip3-text': 'Know someone who could use this tool? Share the link — it is completely free and always will be.',
+    'tip4-title': 'Check the guide',
+    'tip4-text': 'Visit the Guide page for detailed instructions and advanced usage tips.',
 
     /* Blog */
     'blog_link': 'Blog',
