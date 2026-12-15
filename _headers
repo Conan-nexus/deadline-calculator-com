@@ -1,3 +1,5 @@
-# Fix content-type for extensionless blog pages
+# Fix content-type for extensionless pages
 /blog/*
+  Content-Type: text/html
+/guide/*
   Content-Type: text/html
