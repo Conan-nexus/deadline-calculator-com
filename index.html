@@ -25,14 +25,27 @@
 
   <link rel="stylesheet" href="css/style.css">
 
-  <!-- Schema.org HowTo + FAQ -->
+  <!-- Schema.org WebApplication + SoftwareApplication -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "WebPage",
+    "@type": ["WebApplication", "SoftwareApplication"],
     "name": "Deadline Calculator — Free Online Tool",
     "description": "Calculate deadlines, business days and working hours online. Free bilingual FR/EN deadline calculator with holiday calendar.",
     "url": "https://deadline-calculator.com",
+    "author": {
+      "@type": "Organization",
+      "name": "Conan Holding",
+      "url": "https://conanholding.com"
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "applicationCategory": "Utilities",
+    "operatingSystem": "All",
+    "browserRequirements": "Requires JavaScript",
     "mainEntity": [
       {
         "@type": "HowTo",
@@ -75,6 +88,24 @@
           }
         ]
       }
+    ]
+  }
+  </script>
+
+  <!-- Schema.org DefinedTerm -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "DefinedTerm",
+    "@id": "https://deadline-calculator.com#defined-term",
+    "name": [
+      {"@language": "en", "@value": "Deadline Calculator"},
+      {"@language": "fr", "@value": "Calculateur de délais"}
+    ],
+    "inDefinedTermSet": "https://deadline-calculator.com",
+    "description": [
+      {"@language": "en", "@value": "A free online tool to calculate deadlines, working days, and business day counts."},
+      {"@language": "fr", "@value": "Un outil en ligne gratuit pour calculer les délais, jours ouvrés et jours ouvrables."}
     ]
   }
   </script>
@@ -203,6 +234,9 @@
         </div>
       </div>
     </div>
+
+    <!-- AI Definition paragraph -->
+    <p style="font-size:0.95rem;color:#666;margin-bottom:1.5rem;line-height:1.6;"><strong data-i18n="tool_name">Deadline Calculator</strong> <span data-i18n="geo_def">is a free online tool that calculates deadlines, working days, and business day counts. Perfect for project planning, legal deadlines, and administrative scheduling.</span></p>
 
     <!-- How-to Section -->
     <div class="card">

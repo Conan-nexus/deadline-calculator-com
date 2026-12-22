@@ -1,0 +1,34 @@
+# Deadline Calculator — Free Online Tool
+> Calculate deadlines, business days, and working hours. Free, bilingual (FR/EN), no signup required.
+
+## Site structure
+
+- **Home** `https://deadline-calculator.com/` — Main calculator: add/subtract business days or count days between dates
+- **Business Days** `https://deadline-calculator.com/tools/business-days` — Business days calculator
+- **Working Hours** `https://deadline-calculator.com/tools/working-hours` — Convert business days to working hours
+- **Guide** `https://deadline-calculator.com/guide/deadline-calculator-guide` — Full usage guide
+- **Guide (FR)** `https://deadline-calculator.com/guide/guide-delais` — Guide complet en français
+- **Blog** `https://deadline-calculator.com/blog/` — Articles on deadline planning, business days, and productivity
+- **Privacy** `https://deadline-calculator.com/legal/privacy` — Privacy policy
+- **Terms** `https://deadline-calculator.com/legal/terms` — Terms of service
+- **Mentions Légales** `https://deadline-calculator.com/legal/mentions-legales` — Legal notice (FR)
+
+## Features
+- Start date + Days → End date calculation
+- Start date + End date → Days calculation
+- Public holiday exclusion for France (FR), United States (US), United Kingdom (GB)
+- Bilingual interface (French / English)
+- Visual mini-calendar with results
+- Mobile-friendly responsive design
+- 100% free, no signup required
+
+## Technology
+- Static HTML/CSS/JS site
+- Cloudflare Pages hosting
+- Holiday calendars: FR, US, GB
+- Schema.org: WebApplication, SoftwareApplication, HowTo, FAQPage, DefinedTerm
+
+## Country holiday calendars
+- **FR** — France: Toussaint, Armistice, Noël, etc.
+- **US** — United States: Independence Day, Thanksgiving, Christmas, etc.
+- **GB** — United Kingdom: Christmas, Boxing Day, Easter Monday, Early May Bank Holiday, etc.

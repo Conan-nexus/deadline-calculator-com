@@ -145,6 +145,10 @@ const lang = {
 
     /* Errors & Validation */
     'select-country': 'Sélectionnez le pays',
+
+    /* GEO / AI definition */
+    'tool_name': 'Calculateur de Délais',
+    'geo_def': 'est un outil en ligne gratuit qui calcule les délais, jours ouvrés et jours ouvrables. Idéal pour la planification de projets, les délais juridiques et la gestion administrative.',
   },
 
   en: {
@@ -288,6 +292,10 @@ const lang = {
 
     /* Errors & Validation */
     'select-country': 'Select country',
+
+    /* GEO / AI definition */
+    'tool_name': 'Deadline Calculator',
+    'geo_def': 'is a free online tool that calculates deadlines, working days, and business day counts. Perfect for project planning, legal deadlines, and administrative scheduling.',
   }
 };
 
